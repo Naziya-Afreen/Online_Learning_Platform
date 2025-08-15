@@ -1,0 +1,13 @@
+INDEX VERSION 1.4+C:\Users\NAZIYA\eclipse-Online Learning Platform\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3114874634.index
+2793823382.index
+1698827149.index
+3693709918.index
+2738529941.index
+1050042363.index
+887084255.index
+2444194529.index
+752426240.index
+3392093733.index
+3929485682.index
+1400409177.index
